@@ -5,10 +5,10 @@
 基于零 SDK WebGL2 开源工作台 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) 制作的 **Gemini娘**（星穹异瞳猫娘）49 层独立 Live2D 角色包。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/kkangjianshi-coder/langcore-live2d-studio/main/docs/gemini-girl-demo.mp4">
-    <img src="./docs/gemini-girl-preview.png" alt="Gemini娘 16:9 实机工作台预览" width="90%" />
+  <a href="./docs/gemini-girl-preview.png">
+    <img src="./docs/gemini-girl-demo.webp" alt="Gemini娘 14 秒实机动态演示" width="90%" />
   </a><br />
-  <a href="https://raw.githubusercontent.com/kkangjianshi-coder/langcore-live2d-studio/main/docs/gemini-girl-demo.mp4">▶ 观看实机演示视频（33 秒 · 无声 MP4 · 2.8 MB）</a>
+  <sub>实机动态预览（14 秒 · 页面直接播放，无需下载）· <a href="./docs/gemini-girl-preview.png">查看高清静图</a></sub>
 </p>
 
 </div>
