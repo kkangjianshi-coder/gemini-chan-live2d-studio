@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "antigravity",
+  "order": -1,
+  "accent": "#7C6BFF",
+  "assetBase": "./characters/antigravity",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["parts/headdress_star_L.png", "parts/cat_ear_L.png", "parts/face_base.png"],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.18,
+      "offsetY": 10
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Antigravity",
+      "studioTitle": "Antigravity Studio",
+      "tagline": "星穹异瞳猫娘 · 49 件纯原画精模",
+      "featureHint": "粉金异瞳果冻眼 + 蓬松星尾 + 四芒星发饰物理联动",
+      "keywords": "antigravity 反重力 异瞳 猫耳 星尾 四芒星 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Antigravity",
+      "studioTitle": "Antigravity Studio",
+      "tagline": "星穹異瞳貓娘 · 44 件獨立精模",
+      "featureHint": "粉金異瞳果凍眼 + 蓬鬆星尾 + 四芒星髮飾物理聯動",
+      "keywords": "antigravity 反重力 異瞳 貓耳 星尾 四芒星 換角色 switch character"
+    },
+    "en": {
+      "name": "Antigravity",
+      "studioTitle": "Antigravity Studio",
+      "tagline": "Cosmic Heterochromia Cat-Girl · 49 Parts",
+      "featureHint": "Ruby/amber jelly eyes, fluffy cosmic tail & four-point star physics",
+      "keywords": "antigravity cosmic cat girl heterochromia star tail switch character"
+    },
+    "ja": {
+      "name": "Antigravity",
+      "studioTitle": "Antigravity Studio",
+      "tagline": "星穹オッドアイ猫耳 · 44パーツ",
+      "featureHint": "紅金オッドアイ＋ふわふわ星尾＋四芒星ヘアクリップ連動",
+      "keywords": "antigravity 猫耳 オッドアイ 尻尾 キャラ切替"
+    },
+    "ko": {
+      "name": "Antigravity",
+      "studioTitle": "Antigravity Studio",
+      "tagline": "성궁 오드아이 고양이 소녀 · 44파츠",
+      "featureHint": "루비/골드 오드아이 + 복슬복슬 꼬리 + 사망성 헤어핀 물리 연동",
+      "keywords": "antigravity 고양이 귀 오드아이 꼬리 캐릭터 전환"
+    }
+  }
+}
