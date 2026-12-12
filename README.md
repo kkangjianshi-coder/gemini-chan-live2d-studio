@@ -21,8 +21,8 @@
 ## 🚀 本地运行
 
 ```bash
-git clone https://github.com/kkangjianshi-coder/langcore-live2d-studio.git
-cd langcore-live2d-studio
+git clone https://github.com/kkangjianshi-coder/gemini-chan-live2d-studio.git
+cd gemini-chan-live2d-studio
 npm install
 npm run dev
 ```
