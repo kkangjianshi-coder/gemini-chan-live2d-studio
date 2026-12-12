@@ -1,5 +1,38 @@
 <div align="center">
 
+# Gemini娘 · Live2D Studio
+
+基于开源零 SDK WebGL2 引擎 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) 制作的 **Gemini娘**（星穹异瞳猫娘）49 层独立角色包。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/kkangjianshi-coder/langcore-live2d-studio/main/docs/gemini-girl-demo.mp4">
+    <img src="./docs/gemini-girl-preview.png" alt="Gemini娘 16:9 实机工作台预览" width="90%" />
+  </a><br />
+  <a href="https://raw.githubusercontent.com/kkangjianshi-coder/langcore-live2d-studio/main/docs/gemini-girl-demo.mp4">▶ 观看实机演示视频（33 秒 · MP4 · 2.8 MB）</a>
+</p>
+
+</div>
+
+### ✨ 角色包亮点（`src/characters/antigravity/`）
+- **17 张独立无重叠原图 → 49 层原生透明底直出**：涵盖无遮挡裸脸、独立反视差人耳、前刘海、侧发与双丸子头、完整补全后发、蓬松星空猫尾、广袖、星轨百褶裙与垂坠星芒飘带。
+- **精细五官与表情联动**：粉/金异瞳独立瞳孔景深视差、原画四芒星亮眼、原画弯月笑眼、AIUEO 张嘴口腔（白牙/舌头）与嘟嘴 O 口型、动态害羞腮红。
+- **完全解耦**：角色资源独立存放于 `src/characters/antigravity/` 与 `public/characters/antigravity/`，零核心引擎侵入，通过 `npm run check:packs` 与 `npm run build` 校验。
+
+### 🚀 本地运行
+```bash
+git clone https://github.com/kkangjianshi-coder/langcore-live2d-studio.git
+cd langcore-live2d-studio
+npm install
+npm run dev
+```
+启动后打开浏览器访问 `http://localhost:5173/`，默认角色即为 **Gemini娘（Antigravity）**；也可在顶部胶囊栏随时切换语核酱及其他社区角色。
+
+> 致谢与协议：本项目 Fork 自 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)，代码遵循原仓库 [AGPL-3.0](./LICENSE) 协议，角色美术素材遵循 [CC BY-NC-ND 4.0](./public/characters/antigravity/LICENSE.md)。下方完整保留原仓库文档。
+
+---
+
+<div align="center">
+
 <p>
   <strong>简体中文</strong> ·
   <a href="./docs/README.en.md">English</a> ·
