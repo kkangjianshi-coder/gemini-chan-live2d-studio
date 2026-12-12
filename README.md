@@ -6,9 +6,8 @@
 
 <p align="center">
   <a href="./docs/gemini-girl-preview.png">
-    <img src="./docs/gemini-girl-demo.webp" alt="Gemini娘 14 秒实机动态演示" width="90%" />
-  </a><br />
-  <sub>实机动态预览（14 秒 · 页面直接播放，无需下载）· <a href="./docs/gemini-girl-preview.png">查看高清静图</a></sub>
+    <img src="./docs/gemini-girl-demo.webp" alt="Gemini娘 实机预览" width="90%" />
+  </a>
 </p>
 
 </div>
